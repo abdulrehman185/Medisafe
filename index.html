@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="MediSafe AI educational medicine directory">
+  <title>MediSafe AI | Medicine Directory</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="logo">✚</span><div><strong>MediSafe AI</strong><small>Medicine information directory</small></div></div>
+  <button id="langBtn" class="ghost" type="button">اردو / RTL</button>
+</header>
+<main>
+  <section class="hero">
+    <p class="eyebrow">HEALTH INFORMATION • EDUCATIONAL USE</p>
+    <h1>Find medicine information,<br><em>more safely.</em></h1>
+    <p>Search common medicine names or browse by category. Learn general uses and important safety reminders.</p>
+    <div class="searchbar"><span>⌕</span><input id="search" type="search" placeholder="Search medicine, ingredient or category…" aria-label="Search medicines"><button id="clear" type="button">Clear</button></div>
+    <div class="filters" id="filters"></div>
+  </section>
+  <section class="notice"><strong>Important safety notice</strong><p>This directory is for general education only. It is not a complete drug database and cannot diagnose, prescribe, or recommend a personal dose. Always check the package leaflet and ask a qualified pharmacist or clinician. Antibiotics and many other medicines require a prescription.</p></section>
+  <section class="section-head"><div><p class="eyebrow">DIRECTORY</p><h2>Medicine library</h2></div><span id="count" class="count"></span></section>
+  <section id="grid" class="grid" aria-live="polite"></section>
+  <section class="other">
+    <h2>Before taking any medicine</h2>
+    <ul>
+      <li>Check the active ingredient, strength, expiry date and instructions on the original packaging.</li>
+      <li>Tell your healthcare professional about allergies, pregnancy, breastfeeding, medical conditions and other medicines.</li>
+      <li>Do not share prescription medicines or use leftover antibiotics.</li>
+      <li>Keep medicines away from children and store them as the label directs.</li>
+      <li>For suspected overdose, poisoning, severe allergic reaction, chest pain, difficulty breathing or stroke warning signs, seek emergency medical help immediately.</li>
+    </ul>
+  </section>
+</main>
+<footer>© 2026 MediSafe AI · Educational student project · Not a substitute for professional medical advice.</footer>
+<script src="script.js"></script>
+</body>
+</html>
